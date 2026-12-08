@@ -717,7 +717,7 @@
         "author": "HyperPigeon",
         "organization": null,
         "icon_url": "https://cdn.modrinth.com/data/Xt0pMhSq/f27304d1cd9c1c45c8bf3dfa195b91a5570efcfd.png",
-        "last_updated": "2026-07-24 20:08"
+        "last_updated": "2026-12-08 20:20"
     },
     "savage_and_ravage": {
         "namespace": "savage_and_ravage",
@@ -910,5 +910,41 @@
         "organization": "Mojang Studios",
         "icon_url": "https://minecraft.wiki/images/Minecraft_Launcher_MS_Icon.png",
         "last_updated": "2026-11-13 21:00"
+    },
+    "deeperdarker": {
+        "namespace": "deeperdarker",
+        "source": "modrinth",
+        "project_id": "fnAffV0n",
+        "slug": "deeperdarker",
+        "page_url": "https://modrinth.com/mod/deeperdarker",
+        "name": "Deeper and Darker",
+        "author": "nitrodynamite18",
+        "organization": null,
+        "icon_url": "https://cdn.modrinth.com/data/fnAffV0n/be8023f374038c6bd8a52a0e5b2cbc4eb1a37746_96.webp",
+        "last_updated": "2026-12-08 20:33"
+    },
+    "coffeenated": {
+        "namespace": "coffeenated",
+        "source": "modrinth",
+        "project_id": "2QXfj14Q",
+        "slug": "coffeenated",
+        "page_url": "https://modrinth.com/mod/coffeenated",
+        "name": "Coffeenated",
+        "author": "BreakableBrick",
+        "organization": null,
+        "icon_url": "https://cdn.modrinth.com/data/2QXfj14Q/a015b928d130bd6368023713c40627ac107f2891_96.webp",
+        "last_updated": "2026-12-08 20:22"
+    },
+    "cobblemon": {
+        "namespace": "cobblemon",
+        "source": "modrinth",
+        "project_id": "MdwFAVRL",
+        "slug": "cobblemon",
+        "page_url": "https://modrinth.com/mod/cobblemon",
+        "name": "Cobblemon",
+        "author": "Cobbled Studios",
+        "organization": "Cobbled Studios",
+        "icon_url": "https://cdn.modrinth.com/data/MdwFAVRL/abfca1654a2d09bab85cbffcc9869938c951ee0e_96.webp",
+        "last_updated": "2026-12-08 21:29"
     }
 }

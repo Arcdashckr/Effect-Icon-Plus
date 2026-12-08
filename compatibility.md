@@ -5,11 +5,11 @@ Supported mods and their available effect icons.
 > 💡 Click the **icon** or **mod name** to open its page. </br>
 > 💡 Click the **effect count** to browse the resource pack assets.
 
-**Supported Mods:** 74
+**Supported Mods:** 77
 
-**Total Effect Icons:** 464
+**Total Effect Icons:** 472
 
-**Last Updated:** 2026-11-13 22:04
+**Last Updated:** 2026-12-08 21:34
 
 | Icon | Mod | Author | Effects |
 |:---:|------|------|------:|
@@ -56,6 +56,8 @@ Supported mods and their available effect icons.
 | <a href="https://modrinth.com/mod/lets-do-vinery"><img src="https://cdn.modrinth.com/data/1DWmBJVA/029aec55be4d860ba0aede4939dd93332b6dafad_96.webp" width="32"></a> | **[[Let's Do] Vinery](https://modrinth.com/mod/lets-do-vinery)** | by Cristelknight | **[15](https://github.com/Arcdashckr/Effect-Icon-Plus/tree/main/assets/vinery/textures/mob_effect)** |
 | <a href="https://modrinth.com/mod/alexs-mobs"><img src="https://cdn.modrinth.com/data/2cMuAZAp/fbe04602fb0fb336be05e7c40378156b49d50156_96.webp" width="32"></a> | **[Alex's Mobs](https://modrinth.com/mod/alexs-mobs)** | by AlexModGuy | **[19](https://github.com/Arcdashckr/Effect-Icon-Plus/tree/main/assets/alexsmobs/textures/mob_effect)** |
 | <a href="https://modrinth.com/mod/betterend"><img src="https://cdn.modrinth.com/data/gc8OEnCC/3afe2f097e9deff31158da380647fdc47131756f_96.webp" width="32"></a> | **[BetterEnd](https://modrinth.com/mod/betterend)** | by BetterX | **[1](https://github.com/Arcdashckr/Effect-Icon-Plus/tree/main/assets/betterend/textures/mob_effect)** |
+| <a href="https://modrinth.com/mod/coffeenated"><img src="https://cdn.modrinth.com/data/2QXfj14Q/a015b928d130bd6368023713c40627ac107f2891_96.webp" width="32"></a> | **[Coffeenated](https://modrinth.com/mod/coffeenated)** | by BreakableBrick | **[1](https://github.com/Arcdashckr/Effect-Icon-Plus/tree/main/assets/coffeenated/textures/mob_effect)** |
+| <a href="https://modrinth.com/mod/cobblemon"><img src="https://cdn.modrinth.com/data/MdwFAVRL/abfca1654a2d09bab85cbffcc9869938c951ee0e_96.webp" width="32"></a> | **[Cobblemon](https://modrinth.com/mod/cobblemon)** | by Cobbled Studios | **[3](https://github.com/Arcdashckr/Effect-Icon-Plus/tree/main/assets/cobblemon/textures/mob_effect)** |
 | <a href="https://modrinth.com/mod/froot-trees"><img src="https://cdn.modrinth.com/data/bCmFiscu/bb65707721047a747852dbc95edcfc881fc1d459_96.webp" width="32"></a> | **[Froot Trees](https://modrinth.com/mod/froot-trees)** | by DraconicArcher | **[6](https://github.com/Arcdashckr/Effect-Icon-Plus/tree/main/assets/froottrees/textures/mob_effect)** |
 | <a href="https://modrinth.com/mod/friends-and-foes"><img src="https://cdn.modrinth.com/data/POQ2i9zu/0d5db692d86ca2f99935ebc01123d4c55a714122_96.webp" width="32"></a> | **[Friends&Foes (Fabric/Quilt)](https://modrinth.com/mod/friends-and-foes)** | by faboslav | **[1](https://github.com/Arcdashckr/Effect-Icon-Plus/tree/main/assets/friendsandfoes/textures/mob_effect)** |
 | <a href="https://modrinth.com/mod/artifacts"><img src="https://cdn.modrinth.com/data/P0Mu4wcQ/icon.png" width="32"></a> | **[Artifacts](https://modrinth.com/mod/artifacts)** | by florens | **[1](https://github.com/Arcdashckr/Effect-Icon-Plus/tree/main/assets/artifacts/textures/mob_effect)** |
@@ -67,6 +69,7 @@ Supported mods and their available effect icons.
 | <a href="https://modrinth.com/mod/more-totems-of-undying"><img src="https://cdn.modrinth.com/data/Xt0pMhSq/f27304d1cd9c1c45c8bf3dfa195b91a5570efcfd.png" width="32"></a> | **[More Totems of Undying](https://modrinth.com/mod/more-totems-of-undying)** | by HyperPigeon | **[3](https://github.com/Arcdashckr/Effect-Icon-Plus/tree/main/assets/moretotems/textures/mob_effect)** |
 | <a href="https://modrinth.com/mod/blue-skies"><img src="https://cdn.modrinth.com/data/DOSy3C4M/9b070737ed6c944d8a4378851b9c8377323e4e80.png" width="32"></a> | **[Blue Skies](https://modrinth.com/mod/blue-skies)** | by Modding Legacy | **[1](https://github.com/Arcdashckr/Effect-Icon-Plus/tree/main/assets/blue_skies/textures/mob_effect)** |
 | <a href="https://www.minecraft.net/"><img src="https://minecraft.wiki/images/Minecraft_Launcher_MS_Icon.png" width="32"></a> | **[Minecraft](https://www.minecraft.net/)** | by Mojang Studios | **[41](https://github.com/Arcdashckr/Effect-Icon-Plus/tree/main/assets/minecraft/textures/mob_effect)** |
+| <a href="https://modrinth.com/mod/deeperdarker"><img src="https://cdn.modrinth.com/data/fnAffV0n/be8023f374038c6bd8a52a0e5b2cbc4eb1a37746_96.webp" width="32"></a> | **[Deeper and Darker](https://modrinth.com/mod/deeperdarker)** | by nitrodynamite18 | **[4](https://github.com/Arcdashckr/Effect-Icon-Plus/tree/main/assets/deeperdarker/textures/mob_effect)** |
 | <a href="https://modrinth.com/mod/alexs-caves"><img src="https://cdn.modrinth.com/data/U6GY0xp0/4165eef78a7efa0f5acda964dd094c08ee0e5680.png" width="32"></a> | **[Alex's Caves](https://modrinth.com/mod/alexs-caves)** | by Noonyeyz | **[8](https://github.com/Arcdashckr/Effect-Icon-Plus/tree/main/assets/alexscaves/textures/mob_effect)** |
 | <a href="https://modrinth.com/mod/eidolon-edoni"><img src="https://cdn.modrinth.com/data/fSZPmYn4/e124775426aa3ee5f9bcf6d296cf51ade49f70c1.png" width="32"></a> | **[Eidolon:Edoni](https://modrinth.com/mod/eidolon-edoni)** | by Nutminds | **[6](https://github.com/Arcdashckr/Effect-Icon-Plus/tree/main/assets/eidolon_edoni/textures/mob_effect)** |
 | <a href="https://modrinth.com/mod/goety"><img src="https://cdn.modrinth.com/data/4ZVIxU8x/179387b1e0a2d3594b768b4fae8c21b1bd16c377.png" width="32"></a> | **[Goety - The Dark Arts](https://modrinth.com/mod/goety)** | by Polarice3 | **[74](https://github.com/Arcdashckr/Effect-Icon-Plus/tree/main/assets/goety/textures/mob_effect)** |

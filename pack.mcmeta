@@ -1,13 +1,13 @@
 {
   "pack": {
     "description": [
-      "§f├ Effect Icons+ §7v2.1 §f| §a26.2§f+\n",
+      "§f├ Effect Icons+ §7v2.2 §f| §a26.4§f+\n",
       "§f└ §dChat'ur §9Game §6Studios"
     ],
-    "pack_format": 88,
+    "pack_format": 104,
     "supported_formats": {
       "min_inclusive": 4,
-      "max_inclusive": 100
+      "max_inclusive": 150
     }
   }
 }

@@ -4375,6 +4375,100 @@
                 "#0D1C74FF",
                 "#0D1C74FF"
             ]
+        },
+        "coffeenated": {
+            "caffeinated": [
+                "#FFFFFFFF",
+                "#FFFFFFFF",
+                "#FFFFFFFF",
+                "#FFFFFFFF",
+                "#FFFFFFFF",
+                "#FFFFFFFF",
+                "#FFFFFFFF",
+                "#FFFFFFFF",
+                "#FFFFFFFF"
+            ]
+        },
+        "deeperdarker": {
+            "corruption": [
+                "#FFFFFFFF",
+                "#FF8181FF",
+                "#56C8C8FF",
+                "#008F8FFF",
+                "#D70A29FF",
+                "#FF0000FF",
+                "#006353FF",
+                "#A90000FF",
+                "#002E30FF"
+            ],
+            "hemophilia": [
+                "#F4000EFF",
+                "#DA0009FF",
+                "#C10005FF",
+                "#AD0000FF",
+                "#970000FF",
+                "#860000FF",
+                "#860000FF",
+                "#860000FF",
+                "#860000FF"
+            ],
+            "purity": [
+                "#FFFFFFFF",
+                "#FF8181FF",
+                "#56C8C8FF",
+                "#008F8FFF",
+                "#D70A29FF",
+                "#FF0000FF",
+                "#006353FF",
+                "#A90000FF",
+                "#002E30FF"
+            ],
+            "sculk_affinity": [
+                "#E5EBC3FF",
+                "#B9C9CEFF",
+                "#B5BF8BFF",
+                "#9BB0B5FF",
+                "#95A56FFF",
+                "#829BA1FF",
+                "#6A838BFF",
+                "#698872FF",
+                "#536E76FF"
+            ]
+        },
+        "cobblemon": {
+            "cleanse_all": [
+                "#FFD600FF",
+                "#E6AD00FF",
+                "#BD8C00FF",
+                "#FF5013FF",
+                "#946D00FF",
+                "#633F1CFF",
+                "#FF0000FF",
+                "#512D0DFF",
+                "#DA0000FF"
+            ],
+            "cleanse_negative": [
+                "#FFFFFFFF",
+                "#F9FFFFFF",
+                "#86A95AFF",
+                "#FF5013FF",
+                "#6A8846FF",
+                "#547285FF",
+                "#556D36FF",
+                "#385165FF",
+                "#3F5326FF"
+            ],
+            "mental_restoration": [
+                "#FFFFFFFF",
+                "#F9FFFFFF",
+                "#8BFD45FF",
+                "#4ADA37FF",
+                "#547285FF",
+                "#385165FF",
+                "#175118FF",
+                "#0D3C13FF",
+                "#0D3C13FF"
+            ]
         }
     },
     "manual": {
@@ -14144,6 +14238,215 @@
                 "#047EE2FF",
                 "#124486FF",
                 "#0D1C74FF"
+            ]
+        },
+        "coffeenated": {
+            "caffeinated": [
+                "#FFFFFFFF",
+                "#FFFFFFFF",
+                "#FFFFFFFF",
+                "#FFFFFFFF",
+                "#FFFFFFFF",
+                "#FFFFFFFF",
+                "#FFFFFFFF",
+                "#FFFFFFFF",
+                "#FFFFFFFF"
+            ],
+            "caffeinated_all": [
+                "#FFFFFFFF",
+                "#FFFFFFFF",
+                "#FFFFFFFF",
+                "#FFFFFFFF",
+                "#FFFFFFFF",
+                "#FFFFFFFF",
+                "#FFFFFFFF",
+                "#FFFFFFFF",
+                "#FFFFFFFF",
+                "#FFFFFFFF",
+                "#FFFFFFFF",
+                "#FEFEFEFF",
+                "#FBFBFBFF",
+                "#FAFAFAFF",
+                "#F9F9F9FF",
+                "#F6F6F6FF",
+                "#F5F5F5FF",
+                "#EEEEEEFF",
+                "#ECECECFF",
+                "#EBEBEBFF",
+                "#E9E9E9FF",
+                "#E4E4E4FF",
+                "#C6C6C6FF",
+                "#7E7E7EFF",
+                "#7B7B7BFF",
+                "#797979FF"
+            ]
+        },
+        "deeperdarker": {
+            "corruption": [
+                "#FFFFFFFF",
+                "#FF8181FF",
+                "#56C8C8FF",
+                "#008F8FFF",
+                "#D70A29FF",
+                "#FF0000FF",
+                "#006353FF",
+                "#A90000FF",
+                "#002E30FF"
+            ],
+            "corruption_all": [
+                "#FFFFFFFF",
+                "#FF8181FF",
+                "#56C8C8FF",
+                "#008F8FFF",
+                "#D70A29FF",
+                "#FF0000FF",
+                "#006353FF",
+                "#A90000FF",
+                "#002E30FF",
+                "#670000FF",
+                "#290000FF"
+            ],
+            "hemophilia": [
+                "#F4000EFF",
+                "#DA0009FF",
+                "#C10005FF",
+                "#AD0000FF",
+                "#970000FF",
+                "#860000FF",
+                "#860000FF",
+                "#860000FF",
+                "#860000FF"
+            ],
+            "hemophilia_all": [
+                "#F4000EFF",
+                "#DA0009FF",
+                "#C10005FF",
+                "#AD0000FF",
+                "#970000FF",
+                "#860000FF"
+            ],
+            "purity": [
+                "#002E30FF",
+                "#A90000FF",
+                "#006353FF",
+                "#FF0000FF",
+                "#D70A29FF",
+                "#008F8FFF",
+                "#56C8C8FF",
+                "#FF8181FF",
+                "#FFFFFFFF"
+            ],
+            "purity_all": [
+                "#FFFFFFFF",
+                "#FF8181FF",
+                "#56C8C8FF",
+                "#008F8FFF",
+                "#D70A29FF",
+                "#FF0000FF",
+                "#006353FF",
+                "#A90000FF",
+                "#002E30FF",
+                "#670000FF",
+                "#290000FF"
+            ],
+            "sculk_affinity": [
+                "#E5EBC3FF",
+                "#B9C9CEFF",
+                "#B5BF8BFF",
+                "#9BB0B5FF",
+                "#95A56FFF",
+                "#829BA1FF",
+                "#6A838BFF",
+                "#698872FF",
+                "#536E76FF"
+            ],
+            "sculk_affinity_all": [
+                "#E5EBC3FF",
+                "#B9C9CEFF",
+                "#B5BF8BFF",
+                "#9BB0B5FF",
+                "#95A56FFF",
+                "#829BA1FF",
+                "#6A838BFF",
+                "#698872FF",
+                "#536E76FF",
+                "#40606AFF",
+                "#2D505AFF",
+                "#2E4E56FF",
+                "#051A21FF"
+            ]
+        },
+        "cobblemon": {
+            "cleanse_all": [
+                "#FFD600FF",
+                "#E6AD00FF",
+                "#BD8C00FF",
+                "#FF5013FF",
+                "#946D00FF",
+                "#633F1CFF",
+                "#FF0000FF",
+                "#512D0DFF",
+                "#DA0000FF"
+            ],
+            "cleanse_all_all": [
+                "#FFD600FF",
+                "#E6AD00FF",
+                "#BD8C00FF",
+                "#FF5013FF",
+                "#946D00FF",
+                "#633F1CFF",
+                "#FF0000FF",
+                "#512D0DFF",
+                "#DA0000FF",
+                "#940000FF"
+            ],
+            "cleanse_negative": [
+                "#FFFFFFFF",
+                "#F9FFFFFF",
+                "#86A95AFF",
+                "#FF5013FF",
+                "#6A8846FF",
+                "#547285FF",
+                "#556D36FF",
+                "#385165FF",
+                "#3F5326FF"
+            ],
+            "cleanse_negative_all": [
+                "#FFFFFFFF",
+                "#F9FFFFFF",
+                "#86A95AFF",
+                "#FF5013FF",
+                "#6A8846FF",
+                "#547285FF",
+                "#556D36FF",
+                "#385165FF",
+                "#3F5326FF",
+                "#FF0000FF",
+                "#283F1AFF",
+                "#DA0000FF",
+                "#940000FF",
+                "#182D0AFF"
+            ],
+            "mental_restoration": [
+                "#FFFFFFFF",
+                "#F9FFFFFF",
+                "#8BFD45FF",
+                "#4ADA37FF",
+                "#547285FF",
+                "#385165FF",
+                "#175118FF",
+                "#0D3C13FF",
+                "#0D3C13FF"
+            ],
+            "mental_restoration_all": [
+                "#FFFFFFFF",
+                "#F9FFFFFF",
+                "#8BFD45FF",
+                "#4ADA37FF",
+                "#547285FF",
+                "#385165FF",
+                "#175118FF",
+                "#0D3C13FF"
             ]
         }
     }
