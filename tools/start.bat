@@ -16,10 +16,11 @@ echo [5] Manage Mod Metadata
 echo [6] Generate Repository Files
 echo [7] Run Full Pipeline
 echo [8] Clean Temporary Files
-echo [9] Exit
+echo [9] Find Duplicate Icons
+echo [10] Exit
 echo.
 echo ==================================================
-set /p choice="Please select an option (1-9): "
+set /p choice="Please select an option (1-10): "
 
 if "%choice%"=="1" goto download
 if "%choice%"=="2" goto extract
@@ -29,7 +30,8 @@ if "%choice%"=="5" goto metadata
 if "%choice%"=="6" goto repo_files
 if "%choice%"=="7" goto pipeline
 if "%choice%"=="8" goto clean
-if "%choice%"=="9" goto exit
+if "%choice%"=="9" goto duplicates
+if "%choice%"=="10" goto exit
 goto menu
 
 :download
@@ -114,6 +116,15 @@ cls
 echo Cleaning Temporary Files...
 echo.
 python clean_temp.py
+echo.
+pause
+goto menu
+
+:duplicates
+cls
+echo Starting Duplicate Icon Manager...
+echo.
+python find_duplicates.py
 echo.
 pause
 goto menu

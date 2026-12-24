@@ -2,6 +2,7 @@ import os
 import subprocess
 import glob
 from common import *
+from find_duplicates import get_excluded_icon_set
 
 os.makedirs(DISPLAY_DIR, exist_ok=True)
 
@@ -56,16 +57,30 @@ def add_checkerboard_background(source_image, output_image):
         print(f"[-] Error creating background version for '{source_image}': {e}")
 
 
-def generate_grid(mod_ids, output_name_suffix, single=False):
+def generate_grid(mod_ids, output_name_suffix, single=False, apply_exclusions=False):
     if isinstance(mod_ids, str):
         mod_ids = [mod_ids]
+
+    excluded = get_excluded_icon_set() if apply_exclusions else set()
+    excluded_count = 0
 
     all_icons = []
     for mod_id in mod_ids:
         folder_name = mod_id
         effect_dir = os.path.join(ASSETS_DIR, folder_name, "textures", "mob_effect")
         if os.path.exists(effect_dir):
-            all_icons.extend(glob.glob(os.path.join(effect_dir, "*.png")))
+            png_files = sorted(
+                glob.glob(os.path.join(effect_dir, "*.png")),
+                key=lambda p: os.path.basename(p).lower()
+            )
+            for icon_path in png_files:
+                if (folder_name, os.path.basename(icon_path)) in excluded:
+                    excluded_count += 1
+                    continue
+                all_icons.append(icon_path)
+
+    if excluded_count > 0:
+        print(f"[i] Excluded {excluded_count} duplicate icon(s) based on duplicate_choices.json.")
 
     if not all_icons:
         print("[-] No icons (.png) found in the specified folders.")
@@ -142,7 +157,10 @@ def main():
         print("[-] 'assets' folder not found!")
         return
 
-    all_folders = [f for f in os.listdir(ASSETS_DIR) if os.path.isdir(os.path.join(ASSETS_DIR, f))]
+    all_folders = sorted(
+        (f for f in os.listdir(ASSETS_DIR) if os.path.isdir(os.path.join(ASSETS_DIR, f))),
+        key=lambda s: s.lower()
+    )
 
     if choice == "1":
         generate_grid("minecraft", "vanilla")
@@ -159,14 +177,14 @@ def main():
         vanilla_choice = input("Include? (Y/N): ").strip().lower()
 
         target_mods = []
+        if vanilla_choice == "y" and "minecraft" in all_folders:
+            target_mods.append("minecraft")
         for folder in all_folders:
             if folder == "minecraft":
-                if vanilla_choice == "y":
-                    target_mods.append("minecraft")
                 continue
             target_mods.append(folder)
 
-        generate_grid(target_mods, "mod")
+        generate_grid(target_mods, "mod", apply_exclusions=True)
     else:
         print("[-] Invalid choice.")
 

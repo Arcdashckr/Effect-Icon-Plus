@@ -186,7 +186,7 @@ def update_compatibility_file(mod_list_with_counts):
 
     lines = []
     now = datetime.now().strftime("%Y-%m-%d %H:%M")
-    total_mods = len(mod_list_with_counts)
+    total_mods = len([m for m in mod_list_with_counts if m != "minecraft"])
     total_effects = sum(mod_list_with_counts.values())
 
     lines.append("# 🧩 Mod Compatibility")

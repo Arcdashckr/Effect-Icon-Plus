@@ -1,0 +1,1258 @@
+{
+    "decisions": {
+        "born_in_chaos_v1": {
+            "89588b6869981f2a16ce64ca0e7a5bac13d9bdcb063eea1388ec34667ab8b77c": {
+                "files": [
+                    "experience_container.png",
+                    "experiencecontainer.png"
+                ],
+                "keep": [
+                    "experience_container.png"
+                ],
+                "exclude": [
+                    "experiencecontainer.png"
+                ]
+            },
+            "0969620e7ac3527f48bb98240a8b089784cf3bcfd59b7601ec2d7a7b505fdeb2": {
+                "files": [
+                    "terrifying_presence.png",
+                    "terrifyingpresence.png"
+                ],
+                "keep": [
+                    "terrifying_presence.png"
+                ],
+                "exclude": [
+                    "terrifyingpresence.png"
+                ]
+            },
+            "5f970d19a5c46d126b3eabc721e9f1e29eced541b08c639672371976b4562b14": {
+                "files": [
+                    "insect_protection.png",
+                    "insectprotection.png"
+                ],
+                "keep": [
+                    "insect_protection.png"
+                ],
+                "exclude": [
+                    "insectprotection.png"
+                ]
+            },
+            "59d65d518e9c4bd28e2c47951ce6cc9c4ec663f27eccb589a47b31e76c7bd25b": {
+                "files": [
+                    "stone_persistence.png",
+                    "stonepersistence.png"
+                ],
+                "keep": [
+                    "stone_persistence.png"
+                ],
+                "exclude": [
+                    "stonepersistence.png"
+                ]
+            },
+            "f9e1d5a90decbd07e3282d58215a716799f7e76f76a49d46e4e046baa9752088": {
+                "files": [
+                    "wither_resistance.png",
+                    "witherresistance.png"
+                ],
+                "keep": [
+                    "wither_resistance.png"
+                ],
+                "exclude": [
+                    "witherresistance.png"
+                ]
+            },
+            "e90337445ead149d6db79c668ac18c3a25e697226fc241d76b0a4464f808ff79": {
+                "files": [
+                    "predators_desire.png",
+                    "predatorsdesire.png"
+                ],
+                "keep": [
+                    "predators_desire.png"
+                ],
+                "exclude": [
+                    "predatorsdesire.png"
+                ]
+            },
+            "c89a6938f8b8e494b20516deb1e667c69f0196cb64c33611f7de8576fb140a48": {
+                "files": [
+                    "curseofthe_boat.png",
+                    "curseoftheboat.png"
+                ],
+                "keep": [
+                    "curseofthe_boat.png"
+                ],
+                "exclude": [
+                    "curseoftheboat.png"
+                ]
+            },
+            "e280bb41c2533c826d37fa737be768941512acb23e52bcb1c252d37179c0d12a": {
+                "files": [
+                    "infernal_flame.png",
+                    "infernalflame.png"
+                ],
+                "keep": [
+                    "infernal_flame.png"
+                ],
+                "exclude": [
+                    "infernalflame.png"
+                ]
+            },
+            "b14303c02131eba9209a6516fcb7d23181207bb429fc0919b89cebc17ac28362": {
+                "files": [
+                    "rabbit_agility.png",
+                    "rabbitagility.png"
+                ],
+                "keep": [
+                    "rabbit_agility.png"
+                ],
+                "exclude": [
+                    "rabbitagility.png"
+                ]
+            },
+            "014f0a12ee25abaca7dcc1c4e3a5b912e9ea0679a26754745278b2af0460f042": {
+                "files": [
+                    "vampiric_touch.png",
+                    "vampirictouch.png"
+                ],
+                "keep": [
+                    "vampiric_touch.png"
+                ],
+                "exclude": [
+                    "vampirictouch.png"
+                ]
+            },
+            "fa3e84fe042e13f5eca94614bd18d04ca5bb9a6b4390d022216e6a0fd508f08e": {
+                "files": [
+                    "living_cocoon.png",
+                    "living_cocoon_player_side.png",
+                    "livingcocoon.png"
+                ],
+                "keep": [
+                    "living_cocoon.png"
+                ],
+                "exclude": [
+                    "living_cocoon_player_side.png",
+                    "livingcocoon.png"
+                ]
+            },
+            "1e4cb5edd66307896b887dfb1b17acedc8a5caa882a94730002770ede6f288da": {
+                "files": [
+                    "bone_barrier.png",
+                    "bonebarrier.png"
+                ],
+                "keep": [
+                    "bone_barrier.png"
+                ],
+                "exclude": [
+                    "bonebarrier.png"
+                ]
+            },
+            "17f6c801a6810d4cf7385ec4f84df4b6c63fc6a67ee08b60ccd2b4f79ff11614": {
+                "files": [
+                    "rotten_smell.png",
+                    "rottensmell.png"
+                ],
+                "keep": [
+                    "rotten_smell.png"
+                ],
+                "exclude": [
+                    "rottensmell.png"
+                ]
+            },
+            "b2188c175b7c243d80f002978a65cb754fa332fc16d60ba67e40c9432002c4b1": {
+                "files": [
+                    "dark_splash.png",
+                    "darksplash.png"
+                ],
+                "keep": [
+                    "dark_splash.png"
+                ],
+                "exclude": [
+                    "darksplash.png"
+                ]
+            },
+            "e0af577db9aa75441f89758d4eb460bb49978ad011a37138855b675f41e3e04e": {
+                "files": [
+                    "living_bomb.png",
+                    "livingbomb.png"
+                ],
+                "keep": [
+                    "living_bomb.png"
+                ],
+                "exclude": [
+                    "livingbomb.png"
+                ]
+            },
+            "82ddddd7688babe0dc8bce5107d24108099980406ec8f0614d1cdbbfccaf7688": {
+                "files": [
+                    "lifesteal.png",
+                    "lifesteal2.png"
+                ],
+                "keep": [
+                    "lifesteal.png"
+                ],
+                "exclude": [
+                    "lifesteal2.png"
+                ]
+            },
+            "f6f59ca1214a5159c6a6e68ac30d3c345ac582e5f25d3eafca2f70da94698b86": {
+                "files": [
+                    "lost_items.png",
+                    "lostitems.png"
+                ],
+                "keep": [
+                    "lost_items.png"
+                ],
+                "exclude": [
+                    "lostitems.png"
+                ]
+            },
+            "b82bf965702bcd2ab363bb056c629fe46ddc7636dc06df578423191d3f739f62": {
+                "files": [
+                    "overly_heavy_weapon.png",
+                    "overlyheavyweapon.png"
+                ],
+                "keep": [
+                    "overly_heavy_weapon.png"
+                ],
+                "exclude": [
+                    "overlyheavyweapon.png"
+                ]
+            },
+            "3b47ce3a6def50cf163acabbbe89e93c0c194c964404463396d817a611e1e584": {
+                "files": [
+                    "unity_with_darkness.png",
+                    "unitywithdarkness.png"
+                ],
+                "keep": [
+                    "unity_with_darkness.png"
+                ],
+                "exclude": [
+                    "unitywithdarkness.png"
+                ]
+            },
+            "7c4c50b7c73f2add9ad72592547c40de0ef963a59c0f9a0e540e030061cfbd32": {
+                "files": [
+                    "dark_ward.png",
+                    "darkward.png"
+                ],
+                "keep": [
+                    "dark_ward.png"
+                ],
+                "exclude": [
+                    "darkward.png"
+                ]
+            },
+            "ff70f47aaa386689aa854585d7b8662b97b7de4ff755aad6b36290fe2e4c83bb": {
+                "files": [
+                    "magic_depletion.png",
+                    "magicdepletionn.png"
+                ],
+                "keep": [
+                    "magic_depletion.png"
+                ],
+                "exclude": [
+                    "magicdepletionn.png"
+                ]
+            },
+            "0821d9080e77f2c864d47ce2dc2fd732d439104227005a9a32dfd58d18552013": {
+                "files": [
+                    "stimulating.png",
+                    "stimulation.png"
+                ],
+                "keep": [
+                    "stimulating.png"
+                ],
+                "exclude": [
+                    "stimulation.png"
+                ]
+            },
+            "ad59698dedae2b40d5d3d72ce1ce53a14b0e285b34659259f39ebdaf009a3950": {
+                "files": [
+                    "deton.png",
+                    "detonation.png"
+                ],
+                "keep": [
+                    "detonation.png"
+                ],
+                "exclude": [
+                    "deton.png"
+                ]
+            },
+            "6fdba7d5df84b4d27ceb216b58957aafcbdbae41c6bedc567b48cc875e43fa5d": {
+                "files": [
+                    "stann.png",
+                    "stun.png"
+                ],
+                "keep": [
+                    "stun.png"
+                ],
+                "exclude": [
+                    "stann.png"
+                ]
+            },
+            "8fdbd530f9e4a5c28334bbb395531c9f5a511267893ba58844450b2a579044f3": {
+                "files": [
+                    "stunning_strike.png",
+                    "stunningblow.png"
+                ],
+                "keep": [
+                    "stunning_strike.png"
+                ],
+                "exclude": [
+                    "stunningblow.png"
+                ]
+            },
+            "252710bbc5e5e1e46ecfb60abf084c775634a042876f6e55b3cc8749f0e0a700": {
+                "files": [
+                    "summonundead.png",
+                    "undead_summonun.png"
+                ],
+                "keep": [
+                    "summonundead.png"
+                ],
+                "exclude": [
+                    "undead_summonun.png"
+                ]
+            },
+            "73dbc32bcb8d736ad667ab182bba399593bd8cda220566dfae4eb4034d38e86c": {
+                "files": [
+                    "axeatac.png",
+                    "block_break.png",
+                    "blocking.png"
+                ],
+                "keep": [
+                    "axeatac.png"
+                ],
+                "exclude": [
+                    "block_break.png",
+                    "blocking.png"
+                ]
+            },
+            "e23d5bae6bf88ad06ece84ceacf7a1a210ab5bf6c1a9f3243657376806d637ab": {
+                "files": [
+                    "light_rampage.png",
+                    "ramp1.png"
+                ],
+                "keep": [
+                    "light_rampage.png"
+                ],
+                "exclude": [
+                    "ramp1.png"
+                ]
+            },
+            "cdf00b78955fc4f483e78719b522cc7dc11cff48c4fd51b43624653ec74ddcfb": {
+                "files": [
+                    "medium_rampage.png",
+                    "ramp2.png"
+                ],
+                "keep": [
+                    "medium_rampage.png"
+                ],
+                "exclude": [
+                    "ramp2.png"
+                ]
+            },
+            "6eb22484bceffabf1b347a478c90c7508f87162a35c626cf4f1190acd5fbff7e": {
+                "files": [
+                    "ramp3.png",
+                    "strong_rampage.png"
+                ],
+                "keep": [
+                    "strong_rampage.png"
+                ],
+                "exclude": [
+                    "ramp3.png"
+                ]
+            },
+            "cf7bc0c2c21722d0d810d246488202bd21669fc3dba0fe8d892e860e9e41c0cf": {
+                "files": [
+                    "furious_rampage.png",
+                    "ramp4.png"
+                ],
+                "keep": [
+                    "furious_rampage.png"
+                ],
+                "exclude": [
+                    "ramp4.png"
+                ]
+            },
+            "69f4ec1b11f0aa9a9041b2d36e96962895274945c0fd8c3a139ebc9c4f5f53f3": {
+                "files": [
+                    "ramp5.png",
+                    "rampant_rampage.png"
+                ],
+                "keep": [
+                    "rampant_rampage.png"
+                ],
+                "exclude": [
+                    "ramp5.png"
+                ]
+            },
+            "6d2c1c77c69eb7fe6b340b2b9f5ebe1c85f01c52a14800e5f2106181547ea01f": {
+                "files": [
+                    "fish_breath.png",
+                    "rottenfish.png"
+                ],
+                "keep": [
+                    "rottenfish.png"
+                ],
+                "exclude": [
+                    "fish_breath.png"
+                ]
+            },
+            "b97b6dd90b00a33da1ecd52783e4bd583231138d560c63118d549b0945971204": {
+                "files": [
+                    "insipidity.png",
+                    "myiasis.png"
+                ],
+                "keep": [
+                    "insipidity.png"
+                ],
+                "exclude": [
+                    "myiasis.png"
+                ]
+            },
+            "1e4984498af6e4f048bff349ddbfd07f77c2116ef2f3ad1e39d0a3b004df6a45": {
+                "files": [
+                    "gaze_of_terror.png",
+                    "vzor.png"
+                ],
+                "keep": [
+                    "gaze_of_terror.png"
+                ],
+                "exclude": [
+                    "vzor.png"
+                ]
+            },
+            "e434acf4bb40961b1007dfb97d13e3072141a72ec075fdc3c5acebb40622fa7f": {
+                "files": [
+                    "ritual.png",
+                    "sacrifice.png"
+                ],
+                "keep": [
+                    "ritual.png"
+                ],
+                "exclude": [
+                    "sacrifice.png"
+                ]
+            },
+            "555a69d7b7cc33de2170ca332c312455c7527489caa3f8f304fc9b65c97a9929": {
+                "files": [
+                    "puddles.png",
+                    "stimulatingsurge.png"
+                ],
+                "keep": [
+                    "puddles.png"
+                ],
+                "exclude": [
+                    "stimulatingsurge.png"
+                ]
+            },
+            "97c994833a34d7e24a2526415d3cc423a4a81fa7d29dfb3fab2c16080f07729f": {
+                "files": [
+                    "eternal_candy.png",
+                    "sweet_madness.png"
+                ],
+                "keep": [
+                    "eternal_candy.png"
+                ],
+                "exclude": [
+                    "sweet_madness.png"
+                ]
+            },
+            "65edd7987f4bad98e5ff0412cfdff9f439fc7299d1c32e5d6fe704a22a31d958": {
+                "files": [
+                    "frost_defense.png",
+                    "ice_barrier.png"
+                ],
+                "keep": [
+                    "frost_defense.png"
+                ],
+                "exclude": [
+                    "ice_barrier.png"
+                ]
+            },
+            "a7c82329646a52a246db5adbdf133513343160c9a31da2cb63a3927e66220434": {
+                "files": [
+                    "cursed_mark.png",
+                    "run.png"
+                ],
+                "keep": [
+                    "cursed_mark.png"
+                ],
+                "exclude": [
+                    "run.png"
+                ]
+            },
+            "49eb4be822eeb8b1eefbe45937ae99236633ab2309dbc0ed8652dccb456c7960": {
+                "files": [
+                    "barbedattack.png",
+                    "spinyshell.png"
+                ],
+                "keep": [
+                    "spinyshell.png"
+                ],
+                "exclude": [
+                    "barbedattack.png"
+                ]
+            },
+            "f32c659343259b06026a77bf30f4bd2d5e9bf7ae321b534e35b33b3fc480bd4c": {
+                "files": [
+                    "infestationof_flies.png",
+                    "maggot.png"
+                ],
+                "keep": [
+                    "maggot.png"
+                ],
+                "exclude": [
+                    "infestationof_flies.png"
+                ]
+            },
+            "7189418a3be8ac2f7c31d31761c5675cd6edee94b9c4ae4b33a6022ed26163fd": {
+                "files": [
+                    "call.png",
+                    "minion_summon.png"
+                ],
+                "keep": [
+                    "minion_summon.png"
+                ],
+                "exclude": [
+                    "call.png"
+                ]
+            }
+        },
+        "legendary_monsters": {
+            "30ec89e3bbc5b21796ce28483a1f7d0d8f519e721c483120600b09f4354898a6": {
+                "files": [
+                    "chorus_infection.png",
+                    "chorusinfection.png"
+                ],
+                "keep": [
+                    "chorus_infection.png"
+                ],
+                "exclude": [
+                    "chorusinfection.png"
+                ]
+            }
+        },
+        "more_critters": {
+            "f39f911718883f49ec51c115761a9924bd5236fdae4500a20fb814fedbce5a5a": {
+                "files": [
+                    "bouncelizard_sleep.png",
+                    "bouncelizard_voice.png",
+                    "bouncer.png",
+                    "leaper.png",
+                    "sit.png",
+                    "spawn_mightshroom.png",
+                    "spawn_nightshroom.png",
+                    "swimmer.png",
+                    "warptrap_digger.png"
+                ],
+                "keep": [
+                    "bouncer.png"
+                ],
+                "exclude": [
+                    "bouncelizard_sleep.png",
+                    "bouncelizard_voice.png",
+                    "leaper.png",
+                    "sit.png",
+                    "spawn_mightshroom.png",
+                    "spawn_nightshroom.png",
+                    "swimmer.png",
+                    "warptrap_digger.png"
+                ]
+            },
+            "55c7ab51f16e20d108f3849b03ac0d739f5dd477344817a4900e5a6184a8fe4f": {
+                "files": [
+                    "crews_rum.png",
+                    "crewsrum.png"
+                ],
+                "keep": [
+                    "crews_rum.png"
+                ],
+                "exclude": [
+                    "crewsrum.png"
+                ]
+            }
+        },
+        "terramity": {
+            "0ec0de377feb03205991560f171edd78310d0d03e62319322013ceb826ddb796": {
+                "files": [
+                    "armor_ability_cooldown.png",
+                    "armor_set_ability_cooldown.png"
+                ],
+                "keep": [
+                    "armor_ability_cooldown.png"
+                ],
+                "exclude": [
+                    "armor_set_ability_cooldown.png"
+                ]
+            },
+            "4500a9434e3d4b7e474111452e46642523edc7cd5930ae6dcc2c5f176c436410": {
+                "files": [
+                    "universal_transcendence.png",
+                    "universal_transcendence_small.png"
+                ],
+                "keep": [
+                    "universal_transcendence.png"
+                ],
+                "exclude": [
+                    "universal_transcendence_small.png"
+                ]
+            },
+            "e9f3253d63a6d31b3291f6a5b67ab270e1ff6f761702ec7f3d811d80a29a0e2c": {
+                "files": [
+                    "ability_cooldown.png",
+                    "active_ability_cooldown.png"
+                ],
+                "keep": [
+                    "ability_cooldown.png"
+                ],
+                "exclude": [
+                    "active_ability_cooldown.png"
+                ]
+            },
+            "e5092de3d5985d695c2d4983e6dba9e1f3cfd119834bff7883f2de5c555a86cc": {
+                "files": [
+                    "divergency.png",
+                    "divergency_gauntlet.png"
+                ],
+                "keep": [
+                    "divergency.png"
+                ],
+                "exclude": [
+                    "divergency_gauntlet.png"
+                ]
+            },
+            "c81eed995e31d906bea853f3644f89396fa98981346d86c0d041098edc016263": {
+                "files": [
+                    "electric_shock.png",
+                    "electric_shock_effect.png"
+                ],
+                "keep": [
+                    "electric_shock.png"
+                ],
+                "exclude": [
+                    "electric_shock_effect.png"
+                ]
+            },
+            "36bad3720e7bf0dd6ef946e6618ce6b5446d8a46967e790fe5676268aff7fbd4": {
+                "files": [
+                    "giant_sniffers_hoof.png",
+                    "giant_sniffers_hoof_active_ability.png"
+                ],
+                "keep": [
+                    "giant_sniffers_hoof.png"
+                ],
+                "exclude": [
+                    "giant_sniffers_hoof_active_ability.png"
+                ]
+            },
+            "383f3657868fdb8294657816179da51c7856f7f234e47480f5a510239a22b7b0": {
+                "files": [
+                    "phasing.png",
+                    "phasing_effect.png"
+                ],
+                "keep": [
+                    "phasing.png"
+                ],
+                "exclude": [
+                    "phasing_effect.png"
+                ]
+            },
+            "f2990e7bb14aa93174a6425833d116092c2eaf44be0293544511dbd26aebe804": {
+                "files": [
+                    "slam_state.png",
+                    "slam_state_icon.png"
+                ],
+                "keep": [
+                    "slam_state.png"
+                ],
+                "exclude": [
+                    "slam_state_icon.png"
+                ]
+            },
+            "b92f2526b690905def51174b2f9025923ed20087e13e6a727702f044cf095673": {
+                "files": [
+                    "vulnerable.png",
+                    "vulnerable_effect.png"
+                ],
+                "keep": [
+                    "vulnerable.png"
+                ],
+                "exclude": [
+                    "vulnerable_effect.png"
+                ]
+            },
+            "9fd0fcc9a349c7409d3bd1ac71dfd7511c99019cdc30ef42e22e6d3ad29536af": {
+                "files": [
+                    "ultra_sniffer_fur_effect.png",
+                    "ultra_sniffer_fur_guaranteed_crits.png"
+                ],
+                "keep": [
+                    "ultra_sniffer_fur_effect.png"
+                ],
+                "exclude": [
+                    "ultra_sniffer_fur_guaranteed_crits.png"
+                ]
+            },
+            "622512b2b1b3bc38cacf6bed43503086abb085399f17aa1288df4a93da915718": {
+                "files": [
+                    "immune.png",
+                    "immunity.png"
+                ],
+                "keep": [
+                    "immunity.png"
+                ],
+                "exclude": [
+                    "immune.png"
+                ]
+            },
+            "8e933dabcb03f398ea4856d1900e636e4801b2287cea2e7024704882e979fa39": {
+                "files": [
+                    "trembling.png",
+                    "tremor.png"
+                ],
+                "keep": [
+                    "trembling.png"
+                ],
+                "exclude": [
+                    "tremor.png"
+                ]
+            },
+            "6cd6e9df2fb048eea97d5602caf0b3fb08a469673896f9227c0764c5853186fb": {
+                "files": [
+                    "warp_whistle.png",
+                    "warping.png"
+                ],
+                "keep": [
+                    "warp_whistle.png"
+                ],
+                "exclude": [
+                    "warping.png"
+                ]
+            },
+            "663829b843d9a0f25ccbb21b1c4e0ef92a5b27ccb3004e1625e11af227a7dccd": {
+                "files": [
+                    "dash_cooldown.png",
+                    "dash_state.png"
+                ],
+                "keep": [
+                    "dash_cooldown.png"
+                ],
+                "exclude": [
+                    "dash_state.png"
+                ]
+            },
+            "ccb62efd8c42e752e8af6e1a4823c4a7f8875809a399379f7127d35032172b4f": {
+                "files": [
+                    "elytra.png",
+                    "mortal_flight.png"
+                ],
+                "keep": [
+                    "mortal_flight.png"
+                ],
+                "exclude": [
+                    "elytra.png"
+                ]
+            },
+            "b616def0ce133ae794b24a5bab160ca948bc45031ad55b7ac459375a6ccfa522": {
+                "files": [
+                    "nyxium_fire.png",
+                    "shadowflame.png"
+                ],
+                "keep": [
+                    "nyxium_fire.png"
+                ],
+                "exclude": [
+                    "shadowflame.png"
+                ]
+            },
+            "e0cc782dee8c3da53b8e7c8793420dfdbcf9345ba0c6c14689e75226d7d4cb67": {
+                "files": [
+                    "music_sheet.png",
+                    "ocarina_playing.png"
+                ],
+                "keep": [
+                    "music_sheet.png"
+                ],
+                "exclude": [
+                    "ocarina_playing.png"
+                ]
+            },
+            "a3d38162d3c958d9b11c0116725a9684e58d74dd9317c5e3950ab6551ef38488": {
+                "files": [
+                    "entity_attacking.png",
+                    "ruby.png"
+                ],
+                "keep": [
+                    "ruby.png"
+                ],
+                "exclude": [
+                    "entity_attacking.png"
+                ]
+            },
+            "26bf6038450c670b2e113ea92f52f7f79068cb4fd2a05bad130841cf6c3765ea": {
+                "files": [
+                    "archangel_halo.png",
+                    "divine_flight.png"
+                ],
+                "keep": [
+                    "archangel_halo.png"
+                ],
+                "exclude": [
+                    "divine_flight.png"
+                ]
+            }
+        },
+        "arphex": {
+            "f128f39ec17187adc909d3d8675f0cc4997e32ef1e058643774df5aeeb019cef": {
+                "files": [
+                    "breathless.png",
+                    "breathlessair.png",
+                    "spacetime_target.png"
+                ],
+                "keep": [
+                    "breathless.png"
+                ],
+                "exclude": [
+                    "breathlessair.png",
+                    "spacetime_target.png"
+                ]
+            },
+            "133969626857ab851642064271a52a3826f483d654f00dedef5a3d4b79833af9": {
+                "files": [
+                    "debug_effect.png",
+                    "debug_tormentor.png",
+                    "ethereal.png",
+                    "ethereal_charge.png",
+                    "ghost_teleport.png"
+                ],
+                "keep": [
+                    "debug_effect.png"
+                ],
+                "exclude": [
+                    "debug_tormentor.png",
+                    "ethereal.png",
+                    "ethereal_charge.png",
+                    "ghost_teleport.png"
+                ]
+            },
+            "07b53ed97ddcd7c302580229b0cda81337a211fe4d20751863f1bac3bb4a52c5": {
+                "files": [
+                    "display_tormentor_initial.png",
+                    "torment.png",
+                    "tormentor_primary_target.png"
+                ],
+                "keep": [
+                    "torment.png"
+                ],
+                "exclude": [
+                    "display_tormentor_initial.png",
+                    "tormentor_primary_target.png"
+                ]
+            },
+            "170df913b6038aa646a27d9f19006892555da067ce93fe610bae6f06ffd97e69": {
+                "files": [
+                    "enhanced.png",
+                    "enhanced_senses.png"
+                ],
+                "keep": [
+                    "enhanced_senses.png"
+                ],
+                "exclude": [
+                    "enhanced.png"
+                ]
+            },
+            "4c7e07c8137158db3f857aba20f198d08abbcb6d2e73e59b964d72a82f5b53fc": {
+                "files": [
+                    "eternal.png",
+                    "eternal_evasion.png",
+                    "eternal_sustenance.png"
+                ],
+                "keep": [
+                    "eternal.png"
+                ],
+                "exclude": [
+                    "eternal_evasion.png",
+                    "eternal_sustenance.png"
+                ]
+            },
+            "c4595655db7d750ed3fcdfc5ee74fa475e40f3c940604a2107573c8a7c90d007": {
+                "files": [
+                    "fatigue_show.png",
+                    "repulsion.png",
+                    "show.png",
+                    "snatcher_show.png"
+                ],
+                "keep": [
+                    "repulsion.png"
+                ],
+                "exclude": [
+                    "fatigue_show.png",
+                    "show.png",
+                    "snatcher_show.png"
+                ]
+            },
+            "63c40ff14e924906b3aaa3a5b2a0ad332e291260df72d7875a7dfc333cc3f0f7": {
+                "files": [
+                    "ascend_protect.png",
+                    "ascended_protection.png",
+                    "despawn_immunity.png"
+                ],
+                "keep": [
+                    "ascended_protection.png"
+                ],
+                "exclude": [
+                    "ascend_protect.png",
+                    "despawn_immunity.png"
+                ]
+            },
+            "682519e4b955e3a3c11519dbfa5d97f4f6f97fc88afae4b550c70304a3e316e8": {
+                "files": [
+                    "chao_lock.png",
+                    "chaos_targeted.png",
+                    "void_cooldown.png",
+                    "void_protection.png",
+                    "void_repulsion.png",
+                    "voidgeode.png",
+                    "voidlasher_chaos_control.png",
+                    "vortex_cooldown.png"
+                ],
+                "keep": [
+                    "voidgeode.png"
+                ],
+                "exclude": [
+                    "chao_lock.png",
+                    "chaos_targeted.png",
+                    "void_cooldown.png",
+                    "void_protection.png",
+                    "void_repulsion.png",
+                    "voidlasher_chaos_control.png",
+                    "vortex_cooldown.png"
+                ]
+            },
+            "c3cba3d54846c1f715f361d4a929f5e53b4166203ee479e5acfd01a76b68811b": {
+                "files": [
+                    "blocking_effect.png",
+                    "chaos_controlled.png",
+                    "chaos_target.png",
+                    "force_lift.png",
+                    "force_power.png",
+                    "health_analysis.png",
+                    "hover_mode.png",
+                    "invincibility_temp.png",
+                    "thunder_sense.png",
+                    "zoom.png"
+                ],
+                "keep": [
+                    "thunder_sense.png"
+                ],
+                "exclude": [
+                    "blocking_effect.png",
+                    "chaos_controlled.png",
+                    "chaos_target.png",
+                    "force_lift.png",
+                    "force_power.png",
+                    "health_analysis.png",
+                    "hover_mode.png",
+                    "invincibility_temp.png",
+                    "zoom.png"
+                ]
+            },
+            "eb2fc92c76e92d394f9243dea22d1aee49b2d22da9e455890d00bfc70dd4fef2": {
+                "files": [
+                    "splintered_sanity.png",
+                    "torment_spiral.png",
+                    "tormented.png",
+                    "tormentor_burning.png"
+                ],
+                "keep": [
+                    "tormented.png"
+                ],
+                "exclude": [
+                    "splintered_sanity.png",
+                    "torment_spiral.png",
+                    "tormentor_burning.png"
+                ]
+            },
+            "e1802920cc42231c8922c7d48e151d0d9b1168a154e2b3ddc41eb9bd897ba45c": {
+                "files": [
+                    "time_freeze.png",
+                    "time_splash_particle.png"
+                ],
+                "keep": [
+                    "time_freeze.png"
+                ],
+                "exclude": [
+                    "time_splash_particle.png"
+                ]
+            },
+            "906a99ebd6f8f65fa05c8c602955dcad680754fbf7de2c51ad1f170f9dd8424d": {
+                "files": [
+                    "crawling.png",
+                    "jump.png",
+                    "necrosis.png"
+                ],
+                "keep": [
+                    "crawling.png"
+                ],
+                "exclude": [
+                    "jump.png",
+                    "necrosis.png"
+                ]
+            },
+            "d0f52d3e22dae196454666764263e6e2221ce92b5f1c2aa05abe76fbdf899d79": {
+                "files": [
+                    "ab_flight.png",
+                    "abyssal_detector.png"
+                ],
+                "keep": [
+                    "abyssal_detector.png"
+                ],
+                "exclude": [
+                    "ab_flight.png"
+                ]
+            },
+            "92a782c6dd0473ed2ccb83accea25aa7a3fdbd8bdcd6c27708834ab244b70d0c": {
+                "files": [
+                    "constricted.png",
+                    "crabgrab.png"
+                ],
+                "keep": [
+                    "constricted.png"
+                ],
+                "exclude": [
+                    "crabgrab.png"
+                ]
+            }
+        },
+        "nethervinery": {
+            "41073c3eb6c747c4c3c9f808c15cb44d27c7a5cbaa033005e2d0094529df1bb2": {
+                "files": [
+                    "gravedigger.png",
+                    "improved_gravedigger.png"
+                ],
+                "keep": [
+                    "gravedigger.png"
+                ],
+                "exclude": [
+                    "improved_gravedigger.png"
+                ]
+            },
+            "f59a3a2185a8f4fad281e7d85317822556f6874e0ef478e5bed05e40f1a4765d": {
+                "files": [
+                    "hearthstone.png",
+                    "improved_hearthstone.png"
+                ],
+                "keep": [
+                    "hearthstone.png"
+                ],
+                "exclude": [
+                    "improved_hearthstone.png"
+                ]
+            }
+        },
+        "fluorite": {
+            "c5d2d486713fc283bd53ad57c091a3c10102db7c3a465d81351b0576dd1d289e": {
+                "files": [
+                    "buff_1.png",
+                    "buff_one.png"
+                ],
+                "keep": [
+                    "buff_one.png"
+                ],
+                "exclude": [
+                    "buff_1.png"
+                ]
+            },
+            "e48cb69dd97c3d292cb2478e5a62dd428b90fd092a3a77624f3a15348d2aefe8": {
+                "files": [
+                    "buff_2.png",
+                    "buff_two.png"
+                ],
+                "keep": [
+                    "buff_two.png"
+                ],
+                "exclude": [
+                    "buff_2.png"
+                ]
+            },
+            "77e35a7c7bd5b38f5e9c3f32282239042cde3eb96310725840b0fcda340c8c7b": {
+                "files": [
+                    "buff_4.png",
+                    "buff_four.png"
+                ],
+                "keep": [
+                    "buff_four.png"
+                ],
+                "exclude": [
+                    "buff_4.png"
+                ]
+            },
+            "19de0ee60e1892b93af0181e40004e3915fbf3ca780fcf2fdc99ff7e3865ce26": {
+                "files": [
+                    "buff_5.png",
+                    "buff_five.png"
+                ],
+                "keep": [
+                    "buff_five.png"
+                ],
+                "exclude": [
+                    "buff_5.png"
+                ]
+            },
+            "73e597b8153b3a06316610883659b32e8b7d4462ee95f432c81a18c066f73c3d": {
+                "files": [
+                    "lunar_buff.png",
+                    "moon_buff.png"
+                ],
+                "keep": [
+                    "moon_buff.png"
+                ],
+                "exclude": [
+                    "lunar_buff.png"
+                ]
+            },
+            "05b91f76fd3f00c8faa35e91e6435ef85f85230d943346f9bc0b8ea79466b91c": {
+                "files": [
+                    "buff_3.png",
+                    "buff_three.png"
+                ],
+                "keep": [
+                    "buff_three.png"
+                ],
+                "exclude": [
+                    "buff_3.png"
+                ]
+            },
+            "aa661ee510c1de2cdd3aa20a700be5754ebce223b31713e3b40c2a18471daa3c": {
+                "files": [
+                    "fear.png",
+                    "nausea.png"
+                ],
+                "keep": [
+                    "fear.png"
+                ],
+                "exclude": [
+                    "nausea.png"
+                ]
+            },
+            "e97af21dbae43d471464f2f81a409047551f7a8ff4a7861523bab76cedaf4aef": {
+                "files": [
+                    "trial_omen.png",
+                    "vg_cool_down.png"
+                ],
+                "keep": [
+                    "vg_cool_down.png"
+                ],
+                "exclude": [
+                    "trial_omen.png"
+                ]
+            },
+            "17fbf2194b928950ecfccf0e742330c75f46602b3275f6ddb1241d9119b00e16": {
+                "files": [
+                    "chaos.png",
+                    "darkness.png"
+                ],
+                "keep": [
+                    "chaos.png"
+                ],
+                "exclude": [
+                    "darkness.png"
+                ]
+            },
+            "c6cc7f18da05778e1bac186202fb071baefee941de100c76a563b2392f80f6da": {
+                "files": [
+                    "flight.png",
+                    "wind_charged.png"
+                ],
+                "keep": [
+                    "flight.png"
+                ],
+                "exclude": [
+                    "wind_charged.png"
+                ]
+            },
+            "6a0f47e6937853263fc9c41b706a16d238a6e89385236bb6b4393f63f6eceb62": {
+                "files": [
+                    "immunity.png",
+                    "resistance.png"
+                ],
+                "keep": [
+                    "immunity.png"
+                ],
+                "exclude": [
+                    "resistance.png"
+                ]
+            },
+            "6be1f105ef3e7f6d57a8bce0fd9951a00586ef76c2fe11ffdf67cf5c20017800": {
+                "files": [
+                    "hero_of_the_village.png",
+                    "vale_guardian_buff.png"
+                ],
+                "keep": [
+                    "vale_guardian_buff.png"
+                ],
+                "exclude": [
+                    "hero_of_the_village.png"
+                ]
+            },
+            "f4ccbcf08a5015a1e9e31513e37ece65ee50080609eddd8fcc0ca95e885dc323": {
+                "files": [
+                    "darkness_immunity.png",
+                    "glowing.png"
+                ],
+                "keep": [
+                    "darkness_immunity.png"
+                ],
+                "exclude": [
+                    "glowing.png"
+                ]
+            }
+        },
+        "ricedelight": {
+            "6420733ac2ab4f9e698086b865dd693ce4e4673eb3fdf47cd27569d55ae291c0": {
+                "files": [
+                    "choking.png",
+                    "cough.png"
+                ],
+                "keep": [
+                    "choking.png"
+                ],
+                "exclude": [
+                    "cough.png"
+                ]
+            }
+        },
+        "fruitsdelight": {
+            "42051855c8c2544b263d95a1b0b96a1d9ec0058e719f455d7718cbe0da9b804f": {
+                "files": [
+                    "alienating.png",
+                    "disgusted.png"
+                ],
+                "keep": [
+                    "disgusted.png"
+                ],
+                "exclude": [
+                    "alienating.png"
+                ]
+            }
+        },
+        "extravagantdelight": {
+            "83922990caec295f55c229c897d5b6cb6487977f053095b115c0c8a685241d57": {
+                "files": [
+                    "acid_armament.png",
+                    "tropical_punch.png"
+                ],
+                "keep": [
+                    "tropical_punch.png"
+                ],
+                "exclude": [
+                    "acid_armament.png"
+                ]
+            }
+        }
+    }
+}

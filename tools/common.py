@@ -17,6 +17,7 @@ COMPATIBILITY_PATH = os.path.join(ROOT_DIR, "compatibility.md")
 
 STATS_PATH = os.path.join(TOOLS_DIR, "stats.json")
 METADATA_PATH = os.path.join(TOOLS_DIR, "mod_metadata.json")
+DUPLICATE_CHOICES_PATH = os.path.join(TOOLS_DIR, "duplicate_choices.json")
 EXTRACTED_DIR = os.path.join(TOOLS_DIR, "extracted")
 FRAMES_DIR = os.path.join(TOOLS_DIR, "frames")
 COLORS_PATH = os.path.join(TOOLS_DIR, "colors.json")
@@ -76,3 +77,9 @@ def load_stats():
 
 def save_stats(data):
     save_json(STATS_PATH, data)
+
+def load_duplicate_choices():
+    return load_json(DUPLICATE_CHOICES_PATH, {"decisions": {}})
+
+def save_duplicate_choices(data):
+    save_json(DUPLICATE_CHOICES_PATH, data)
