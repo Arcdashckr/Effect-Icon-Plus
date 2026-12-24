@@ -9,7 +9,7 @@ Supported mods and their available effect icons.
 
 **Total Effect Icons:** 869
 
-**Last Updated:** 2026-12-24 22:16
+**Last Updated:** 2026-12-24 22:54
 
 | Icon | Mod | Author | Effects |
 |:---:|------|------|------:|
@@ -72,7 +72,7 @@ Supported mods and their available effect icons.
 | <a href="https://modrinth.com/mod/wilder-wild"><img src="https://cdn.modrinth.com/data/AtHRJSUW/9cef13699a169068ba7a8cc23bb3e5bae86f30fa_96.webp" width="32"></a> | **[Wilder Wild](https://modrinth.com/mod/wilder-wild)** | by FrozenBlock | **[2](https://github.com/Arcdashckr/Effect-Icon-Plus/tree/main/assets/wilderwild/textures/mob_effect)** |
 | <a href="https://modrinth.com/mod/dehydration"><img src="https://cdn.modrinth.com/data/qWDh3G0p/b20efa12909ad14f8696765518a3d589cfba686d.png" width="32"></a> | **[Dehydration](https://modrinth.com/mod/dehydration)** | by Globox1997 | **[2](https://github.com/Arcdashckr/Effect-Icon-Plus/tree/main/assets/dehydration/textures/mob_effect)** |
 | <a href="https://modrinth.com/mod/quark"><img src="https://cdn.modrinth.com/data/qnQsVE2z/aef2119751d026421b9e9dc83d4470eec9f91a16_96.webp" width="32"></a> | **[Quark](https://modrinth.com/mod/quark)** | by GoesBySully | **[1](https://github.com/Arcdashckr/Effect-Icon-Plus/tree/main/assets/quark/textures/mob_effect)** |
-| <a href="https://modrinth.com/mod/bountiful-fares"><img src="https://cdn.modrinth.com/data/YgrSDjlb/f4e10611dcc1791138225224fa444f5a8ef4348f_96.webp" width="32"></a> | **[Bountiful Fares](https://modrinth.com/mod/bountiful-fares)** | by Heccology | **[6](https://github.com/Arcdashckr/Effect-Icon-Plus/tree/main/assets/bountifulfares/textures/mob_effect)** |
+| <a href="https://modrinth.com/mod/bountiful-fares"><img src="https://cdn.modrinth.com/data/YgrSDjlb/4f4e24212c5e5dc7fd798bc3fa8ef8579dbdb5d5_96.webp" width="32"></a> | **[Bountiful Fares](https://modrinth.com/mod/bountiful-fares)** | by Heccology | **[6](https://github.com/Arcdashckr/Effect-Icon-Plus/tree/main/assets/bountifulfares/textures/mob_effect)** |
 | <a href="https://modrinth.com/mod/dungeon-now-loading"><img src="https://cdn.modrinth.com/data/vZoqTqwv/d4f5abc97489df78a8743d3db4e616301ae8cb11.png" width="32"></a> | **[Dungeon Now Loading](https://modrinth.com/mod/dungeon-now-loading)** | by HexNowLoadingYT | **[1](https://github.com/Arcdashckr/Effect-Icon-Plus/tree/main/assets/dungeonnowloading/textures/mob_effect)** |
 | <a href="https://modrinth.com/mod/hybrid-aquatic"><img src="https://cdn.modrinth.com/data/HH4FjUqN/fabc8a1246571bbf44d0cb097073eafcfda2706c_96.webp" width="32"></a> | **[Hybrid Aquatic](https://modrinth.com/mod/hybrid-aquatic)** | by Hybrid Labs | **[6](https://github.com/Arcdashckr/Effect-Icon-Plus/tree/main/assets/hybrid_aquatic/textures/mob_effect)** |
 | <a href="https://modrinth.com/mod/more-totems-of-undying"><img src="https://cdn.modrinth.com/data/Xt0pMhSq/f27304d1cd9c1c45c8bf3dfa195b91a5570efcfd.png" width="32"></a> | **[More Totems of Undying](https://modrinth.com/mod/more-totems-of-undying)** | by HyperPigeon | **[3](https://github.com/Arcdashckr/Effect-Icon-Plus/tree/main/assets/moretotems/textures/mob_effect)** |
