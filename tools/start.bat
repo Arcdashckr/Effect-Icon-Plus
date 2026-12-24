@@ -17,10 +17,11 @@ echo [6] Generate Repository Files
 echo [7] Run Full Pipeline
 echo [8] Clean Temporary Files
 echo [9] Find Duplicate Icons
-echo [10] Exit
+echo [10] Create Release Zip
+echo [11] Exit
 echo.
 echo ==================================================
-set /p choice="Please select an option (1-10): "
+set /p choice="Please select an option (1-11): "
 
 if "%choice%"=="1" goto download
 if "%choice%"=="2" goto extract
@@ -31,7 +32,8 @@ if "%choice%"=="6" goto repo_files
 if "%choice%"=="7" goto pipeline
 if "%choice%"=="8" goto clean
 if "%choice%"=="9" goto duplicates
-if "%choice%"=="10" goto exit
+if "%choice%"=="10" goto release
+if "%choice%"=="11" goto exit
 goto menu
 
 :download
@@ -125,6 +127,15 @@ cls
 echo Starting Duplicate Icon Manager...
 echo.
 python find_duplicates.py
+echo.
+pause
+goto menu
+
+:release
+cls
+echo Starting Release Zip Creator...
+echo.
+python create_release.py
 echo.
 pause
 goto menu

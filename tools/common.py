@@ -7,6 +7,7 @@ TOOLS_DIR = os.path.join(ROOT_DIR, "tools")
 ASSETS_DIR = os.path.join(ROOT_DIR, "assets")
 IMAGES_DIR = os.path.join(ROOT_DIR, "images")
 DISPLAY_DIR = os.path.join(IMAGES_DIR, "display")
+RELEASES_DIR = os.path.join(ROOT_DIR, "releases")
 
 MODS_DIR = os.path.join(TOOLS_DIR, "mods")
 CACHE_DIR = os.path.join(TOOLS_DIR, "cache")
